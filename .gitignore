@@ -1,0 +1,71 @@
+# ===========================================
+# 肿瘤检测与分析平台 - .gitignore
+# ===========================================
+
+# --- Environment ---
+.env
+*.env.local
+*.env.*.local
+
+# --- Go ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+
+# --- Node / Vue ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+*.egg
+.Python
+env/
+venv/
+.venv/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- TensorFlow logs ---
+logs/
+*.log
+
+# --- Training data (large, separate storage) ---
+data/train/
+data/label/
+
+# --- Model files ---
+*.h5
+*.ckpt*
+*.meta
+*.index
+*.data-00000-of-00001
+saved_model/
+efficientnet-b0/
+
+# --- Claude ---
+.claude/
+
+# --- OS ---
+.DS_Store
+Thumbs.db

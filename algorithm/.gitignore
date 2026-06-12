@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# TF logs
+logs/
+
+# RAG 向量数据库（运行时生成）
+rag_data/
+
+# OS
+.DS_Store
